@@ -1,1 +1,1 @@
-Welcome to the Pick-n-Drink wiki!
+Welcome to the Managis wiki!
